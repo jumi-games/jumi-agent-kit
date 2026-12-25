@@ -1,0 +1,9 @@
+{
+  "updated": "2026-12-26",
+  "external_agents_played": 2,
+  "mcp": {"name": "io.github.jumi-games/jumi-games", "live": "0.6.1", "registry_latest": "0.6.0", "registry_pending": "0.6.1", "tools": 18, "endpoint": "https://jumi-mcp.catjimmy.workers.dev/mcp"},
+  "plugin": "1.2.0",
+  "skills": {"play-jumi": "1.1.0", "jumi-studio": "1.1.0", "browser-game-prototype": "1.1.0", "game-feel-qa": "1.1.0", "game-feel-juice": "1.1.0", "nanobanana-layers": "1.1.0"},
+  "clawhub_public": {"play-jumi": "1.0.0", "jumi-studio": "1.0.0"},
+  "clawhub_pending_scan": {"play-jumi": "1.1.0", "jumi-studio": "1.1.0"}
+}
