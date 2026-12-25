@@ -1,5 +1,12 @@
 # 全盤清冊 — GitHub + 本地逐一分類（2026-12-26 實查）
 
+> ⚠️ **草案 DRAFT（2026-12-26 修訂）**：本設計未經確認，不算定案，禁止照此封存/刪除/遷移。
+> 實查更正：6 個 fork 中 4 個有 open 上游 PR（刪 fork 會關 PR）；jumi-brain-backup 是每日備份機制本體，
+> 無替代備份＋還原演練前不可遷出/封存；legacy repo 有 wrangler/Pages 部署綁定未查清前不可封存；
+> Jimmy-for-fun 原地不搬（URL 是合約）。執行順序：凍結→備份還原演練→fork 等 PR 結案→
+> legacy 逐一查部署/引用→機密全掃後才議 private ops。
+
+
 判定詞：**留**（active）／**維**（maintenance）／**併**（併入他處後封存）／
 **封**（archive 唯讀）／**刪**（可刪）／**遷**（搬進 jumi-ops 或外部儲存）／
 **系統**（Muse runtime 管理，不碰）。

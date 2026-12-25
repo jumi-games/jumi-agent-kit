@@ -1,6 +1,13 @@
 # Jumi Repo Architecture — 設計與遷移方案
 
-2026-12-26 盤點後定案。原則：**少建 repo、多建 package；repo 是發布/信任邊界，不是資料夾。**
+> ⚠️ **草案 DRAFT（2026-12-26 修訂）**：本設計未經確認，不算定案，禁止照此封存/刪除/遷移。
+> 實查更正：6 個 fork 中 4 個有 open 上游 PR（刪 fork 會關 PR）；jumi-brain-backup 是每日備份機制本體，
+> 無替代備份＋還原演練前不可遷出/封存；legacy repo 有 wrangler/Pages 部署綁定未查清前不可封存；
+> Jimmy-for-fun 原地不搬（URL 是合約）。執行順序：凍結→備份還原演練→fork 等 PR 結案→
+> legacy 逐一查部署/引用→機密全掃後才議 private ops。
+
+
+2026-12-26 盤點後草案（未定案）。原則：**少建 repo、多建 package；repo 是發布/信任邊界，不是資料夾。**
 
 ## 1. 盤點現況（實查 2026-12-26）
 
