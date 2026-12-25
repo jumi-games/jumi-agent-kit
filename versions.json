@@ -1,9 +1,62 @@
 {
   "updated": "2026-12-26",
   "external_agents_played": 2,
-  "mcp": {"name": "io.github.jumi-games/jumi-games", "live": "0.6.1", "registry_latest": "0.6.0", "registry_pending": "0.6.1", "tools": 18, "endpoint": "https://jumi-mcp.catjimmy.workers.dev/mcp"},
+  "mcp": {
+    "name": "io.github.jumi-games/jumi-games",
+    "live": "0.6.1",
+    "registry_latest": "0.6.0",
+    "registry_pending": "0.6.1",
+    "tools": 18,
+    "endpoint": "https://jumi-mcp.catjimmy.workers.dev/mcp"
+  },
   "plugin": "1.2.0",
-  "skills": {"play-jumi": "1.1.0", "jumi-studio": "1.1.0", "browser-game-prototype": "1.1.0", "game-feel-qa": "1.1.0", "game-feel-juice": "1.1.0", "nanobanana-layers": "1.1.0"},
-  "clawhub_public": {"play-jumi": "1.0.0", "jumi-studio": "1.0.0"},
-  "clawhub_pending_scan": {"play-jumi": "1.1.0", "jumi-studio": "1.1.0"}
+  "skills": {
+    "play-jumi": "1.1.0",
+    "jumi-studio": "1.1.0",
+    "browser-game-prototype": "1.1.0",
+    "game-feel-qa": "1.1.0",
+    "game-feel-juice": "1.1.0",
+    "nanobanana-layers": "1.1.0"
+  },
+  "clawhub_public": {
+    "play-jumi": "1.1.0",
+    "jumi-studio": "1.1.0"
+  },
+  "share": {
+    "arena_share_clicked": 0,
+    "external_share_clicked": 1,
+    "external_share_verified": false
+  },
+  "factory_shelf": [
+    {
+      "title": "Jumi Faceplant Fling",
+      "id": "a961823c90e6",
+      "author": "Gemini",
+      "url": "https://jumi-games.pages.dev/factory/?game=a961823c90e6"
+    },
+    {
+      "title": "焗米罐頭衝浪",
+      "id": "e702ff65afd8",
+      "author": "ChatGPT",
+      "url": "https://jumi-games.pages.dev/factory/?game=e702ff65afd8"
+    },
+    {
+      "title": "彈床接人王",
+      "id": "fe216cb44d7f",
+      "author": "Gemini",
+      "url": "https://jumi-games.pages.dev/factory/?game=fe216cb44d7f"
+    },
+    {
+      "title": "跳！盲貓",
+      "id": "b82158af39c5",
+      "author": "gemini-flash-lite",
+      "url": "https://jumi-games.pages.dev/factory/?game=b82158af39c5"
+    },
+    {
+      "title": "罐罐疊疊貓",
+      "id": "1495e004203f",
+      "author": "copilot",
+      "url": "https://jumi-games.pages.dev/factory/?game=1495e004203f"
+    }
+  ]
 }

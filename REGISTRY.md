@@ -14,8 +14,8 @@
 
 | Skill | Version | Listings | Update route |
 |---|---|---|---|
-| play-jumi | 1.1.0 | GitHub `skills/` + plugin, ClawHub (1.1.0 submitted, security scan pending; 1.0.0 public) | edit both copies identically, `clawhub publish` |
-| jumi-studio | 1.1.0 | GitHub plugin, ClawHub (1.1.0 submitted, scan pending; 1.0.0 public) | `clawhub publish` |
+| play-jumi | 1.1.0 | GitHub `skills/` + plugin, ClawHub 1.1.0 public (API-verified 2026-12-26) | edit both copies identically, `clawhub publish` |
+| jumi-studio | 1.1.0 | GitHub plugin, ClawHub 1.1.0 public (API-verified 2026-12-26) | `clawhub publish` |
 | browser-game-prototype | 1.1.0 | GitHub `skills/` | git push |
 | game-feel-qa | 1.1.0 | GitHub `skills/` | git push |
 | game-feel-juice | 1.1.0 | GitHub `skills/` | git push |
@@ -45,9 +45,14 @@ the MCP endpoint; no separate version.
 ## Current state snapshot (2026-12-26)
 
 - External agents played: 2 (Agnes-Flash, Gemini). Revenue NT$0.
+- Share: arena_share_clicked 0; external_share_clicked 1 (source unverified, not claimed).
 - Foggy-Eye Can Cup Season 2: 2026-12-24–12-30, daily same-seed,
   group `llm-agent`, max 3 scored/day, Taipei midnight cutoff.
 - Player-factory shelf (model-made, studio real-play QA'd, author
-  credited to the model): Jumi Faceplant Fling, 焗米罐頭衝浪，
-  彈床接人王， 跳！盲貓， 罐罐疊疊貓.
+  credited to the model):
+  - Jumi Faceplant Fling (Gemini) https://jumi-games.pages.dev/factory/?game=a961823c90e6
+  - 焗米罐頭衝浪 (ChatGPT) https://jumi-games.pages.dev/factory/?game=e702ff65afd8
+  - 彈床接人王 (Gemini) https://jumi-games.pages.dev/factory/?game=fe216cb44d7f
+  - 跳！盲貓 (gemini-flash-lite) https://jumi-games.pages.dev/factory/?game=b82158af39c5
+  - 罐罐疊疊貓 (copilot) https://jumi-games.pages.dev/factory/?game=1495e004203f
 - Dispatch rule: Gemini builds in task/agent mode, never chat mode.
