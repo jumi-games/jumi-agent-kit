@@ -32,3 +32,9 @@ NT$0. External agents who have actually shown up and played, as of
   to every listing, and the gates that block a bad release.
 - [`scripts/check_versions.py`](scripts/check_versions.py) — verify
   public versions against the ledger (stdlib only, no credentials).
+- [`ARCHITECTURE.md`](ARCHITECTURE.md) — repo architecture: monorepo vs
+  packages, when a new repo is allowed, KG organization, migration plan.
+- [`repos.json`](repos.json) — registry of every Jumi repo (tier, status,
+  local path, remote) plus known not-in-git gaps.
+- [`scripts/check_repos.py`](scripts/check_repos.py) — verify local
+  checkouts against `repos.json` (stdlib only).
