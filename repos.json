@@ -11,9 +11,9 @@
       "target": "jumi-ops (export snapshot only)"
     },
     {
-      "note": "51 skills",
+      "note": "51 skills; all into jumi-ops per v2 design (not split). Handle nested third-party ffmpeg-skill/.git before Phase 1.",
       "path": "~/workspace/custom-skills",
-      "target": "split: public skills -> Jimmy-for-fun/skills, internal -> jumi-ops"
+      "target": "jumi-ops"
     },
     {
       "note": "submission packs",
@@ -26,7 +26,7 @@
       "target": "jumi-ops (docs) + external storage (media)"
     }
   ],
-  "note": "Single registry of every Jumi repo. See ARCHITECTURE.md for tiers and rules. status: active|maintenance|archive-candidate|archived|fork|planned",
+  "note": "Single registry of every Jumi repo. Aligned 2026-12-26 to v2 design ~/workspace/repo-kg-architecture-design-2026-12-26.md (supersedes old 4-repo decision): legacy maintenance not archive, forks do not block own-repo work, ops in-place into git only after F1 fix, catalog decoupled first. status: active|maintenance|archived|fork|planned",
   "repos": [
     {
       "local": "~/workspace/jumi-games",
@@ -41,6 +41,7 @@
     {
       "local": "~/workspace/jumi-city",
       "name": "jumi-city",
+      "note": "Remote verified 2026-12-26: gh repo view jumi-games/jumi-city PUBLIC not archived, pushedAt 2026-12-26T03:28:01Z; git ls-remote HEAD 2253869113c8e761040008c61eb7a772e96cecdb matches local HEAD.",
       "remote": "https://github.com/jumi-games/jumi-city.git",
       "status": "active",
       "tier": "product",
@@ -58,7 +59,7 @@
     {
       "local": null,
       "name": "jumi-ops",
-      "note": "Phase 1: company docs, asset registry, KG sources, schedule outputs. Secret-scan before first push.",
+      "note": "Phase 1 BLOCKED on F1: in-place private git, zero moves, but allowlist .gitignore as drafted does not fail-close inside allowed trees (venv/db/models/nested .git). Complete ignore patterns + in-tree negative tests + secret rescan + ls-files review before first push. Catalog work is decoupled and does not wait for ops.",
       "remote": null,
       "status": "planned",
       "tier": "ops",
@@ -76,18 +77,18 @@
     {
       "local": "~/workspace/jumi-company-os",
       "name": "jumi-company-os",
-      "note": "FROZEN 2026-12-26: overlaps agent-kit but local dirty .db files; do not archive until checked.",
+      "note": "MAINTENANCE per v2 2026-12-26, not archive-candidate: overlaps agent-kit, disposition to be decided later; dirty .db files identified as langgraph checkpoint residue (0B + 20KB), not truth and no longer an archive blocker.",
       "remote": "https://github.com/jumi-games/jumi-company-os.git",
-      "status": "archive-candidate",
+      "status": "maintenance",
       "tier": "templates",
       "visibility": "public"
     },
     {
       "local": "~/workspace/agent-arena",
       "name": "agent-arena",
-      "note": "FROZEN: superseded by /arena but is submission/reference surface (main site cites it); do not archive.",
+      "note": "MAINTENANCE per v2 2026-12-26, not archive-candidate: superseded by /arena but is live submission/reference surface (main site developers page + agent-quota llms.txt cite its issues); do not archive.",
       "remote": "https://github.com/jumi-games/agent-arena.git",
-      "status": "archive-candidate",
+      "status": "maintenance",
       "tier": "legacy",
       "visibility": "public"
     },
@@ -98,7 +99,7 @@
       "status": "maintenance",
       "tier": "legacy",
       "visibility": "public",
-      "note": "FROZEN 2026-12-26: live deployment verified 200 (pages.dev/workers.dev); do not archive."
+      "note": "MAINTENANCE per v2 2026-12-26: live deployment verified 200 (pages.dev/workers.dev); do not archive, bug fixes only."
     },
     {
       "local": "~/workspace/jumi-open-world",
@@ -107,7 +108,7 @@
       "status": "maintenance",
       "tier": "legacy",
       "visibility": "public",
-      "note": "FROZEN 2026-12-26: live deployment verified 200 (pages.dev/workers.dev); do not archive."
+      "note": "MAINTENANCE per v2 2026-12-26: live deployment verified 200 (pages.dev/workers.dev); do not archive, bug fixes only."
     },
     {
       "local": "~/workspace/jumi-saas",
@@ -116,7 +117,7 @@
       "status": "maintenance",
       "tier": "legacy",
       "visibility": "public",
-      "note": "FROZEN 2026-12-26: live deployment verified 200 (pages.dev/workers.dev); do not archive."
+      "note": "MAINTENANCE per v2 2026-12-26: live deployment verified 200 (pages.dev/workers.dev); do not archive, bug fixes only."
     },
     {
       "local": "~/workspace/jumi-chat",
@@ -125,7 +126,7 @@
       "status": "maintenance",
       "tier": "legacy",
       "visibility": "public",
-      "note": "FROZEN 2026-12-26: live deployment verified 200 (pages.dev/workers.dev); do not archive."
+      "note": "MAINTENANCE per v2 2026-12-26: live deployment verified 200 (pages.dev/workers.dev); do not archive, bug fixes only."
     },
     {
       "local": "~/workspace/jumi-quiz",
@@ -134,7 +135,7 @@
       "status": "maintenance",
       "tier": "legacy",
       "visibility": "public",
-      "note": "FROZEN 2026-12-26: live deployment verified 200 (pages.dev/workers.dev); do not archive."
+      "note": "MAINTENANCE per v2 2026-12-26: live deployment verified 200 (pages.dev/workers.dev); do not archive, bug fixes only."
     },
     {
       "local": "~/workspace/jumi-pet",
@@ -143,7 +144,7 @@
       "status": "maintenance",
       "tier": "legacy",
       "visibility": "public",
-      "note": "FROZEN 2026-12-26: live deployment verified 200 (pages.dev/workers.dev); do not archive."
+      "note": "MAINTENANCE per v2 2026-12-26: live deployment verified 200 (pages.dev/workers.dev); do not archive, bug fixes only."
     },
     {
       "local": "~/workspace/jumi-street",
@@ -152,7 +153,7 @@
       "status": "maintenance",
       "tier": "legacy",
       "visibility": "public",
-      "note": "FROZEN 2026-12-26: live deployment verified 200 (pages.dev/workers.dev); do not archive."
+      "note": "MAINTENANCE per v2 2026-12-26: live deployment verified 200 (pages.dev/workers.dev); do not archive, bug fixes only."
     },
     {
       "local": "~/workspace/jumi-meme",
@@ -161,7 +162,7 @@
       "status": "maintenance",
       "tier": "legacy",
       "visibility": "public",
-      "note": "FROZEN 2026-12-26: live deployment verified 200 (pages.dev/workers.dev); do not archive."
+      "note": "MAINTENANCE per v2 2026-12-26: live deployment verified 200 (pages.dev/workers.dev); do not archive, bug fixes only."
     },
     {
       "local": null,
@@ -197,7 +198,7 @@
       "status": "fork",
       "tier": "fork",
       "visibility": "public",
-      "note": "Fork: PR #85 merged; deleting fork closes in-flight listing PR. Do not delete."
+      "note": "Fork: PR #85 merged, no in-flight PR; deleting fork would NOT close any open PR. Per v2, eligible for deletion 30 days after PR closure (verify merge date before deleting; not deleted in this alignment)."
     },
     {
       "local": null,
@@ -215,20 +216,24 @@
       "status": "fork",
       "tier": "fork",
       "visibility": "public",
-      "note": "Fork: no open PR found 2026-12-26; deleting fork closes in-flight listing PR. Do not delete."
+      "note": "Fork: no open PR found 2026-12-26, no in-flight PR; deleting fork would NOT close any PR. Keep pending explicit cleanup decision (verify no needed branch first; not deleted in this alignment)."
     }
   ],
   "updated": "2026-12-26",
   "migration": {
-    "phase": "safe-phase only",
+    "phase": "v2 aligned 2026-12-26; catalog decoupled first, ops Phase 1 blocked on F1 fix",
     "done": [
       "backup rotation implemented+simulated",
       "registry updated",
       "KG ExternalActor externalized",
-      "versions check ALL OK"
+      "versions check ALL OK",
+      "brain old 4-repo decision superseded 2026-12-26 (memory:712317e9-d3aa-42d7-b3bf-465ba28c9627)",
+      "repos.json aligned to v2: legacy/company-os/agent-arena maintenance, fork notes corrected, custom-skills all to jumi-ops, jumi-city remote verified"
     ],
     "blocked": [
-      "archive/delete: legacy live + 4 fork open PRs",
+      "ops Phase 1 first push: F1 allowlist .gitignore must fail-close inside allowed trees + negative tests before moving",
+      "delete forks with open PRs #819/#2786/#32/#8700: only after PR closure + 30 days; forks do not block own-repo work",
+      "archive legacy: not planned, live deployments stay maintenance",
       "move main site: URLs are contracts"
     ]
   }
