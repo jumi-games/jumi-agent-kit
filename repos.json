@@ -57,11 +57,11 @@
       "visibility": "public"
     },
     {
-      "local": null,
+      "local": "~/workspace",
       "name": "jumi-ops",
-      "note": "Phase 1 BLOCKED on F1: in-place private git, zero moves, but allowlist .gitignore as drafted does not fail-close inside allowed trees (venv/db/models/nested .git). Complete ignore patterns + in-tree negative tests + secret rescan + ls-files review before first push. Catalog work is decoupled and does not wait for ops.",
-      "remote": null,
-      "status": "planned",
+      "note": "F1 fixed 2026-12-26: allowlist-gated ops truth, first push 405893a to private jumi-ops (in-place ~/workspace, zero moves); pre-commit hook installed from ops/pre-commit.sh.",
+      "remote": "https://github.com/jumi-games/jumi-ops.git",
+      "status": "active",
       "tier": "ops",
       "visibility": "private"
     },
@@ -221,17 +221,17 @@
   ],
   "updated": "2026-12-26",
   "migration": {
-    "phase": "v2 aligned 2026-12-26; catalog decoupled first, ops Phase 1 blocked on F1 fix",
+    "phase": "v2 aligned 2026-12-26; catalog Phase 1 merged to main b50d194, ops Phase 1 F1 fixed and first-pushed 405893a",
     "done": [
       "backup rotation implemented+simulated",
       "registry updated",
       "KG ExternalActor externalized",
       "versions check ALL OK",
       "brain old 4-repo decision superseded 2026-12-26 (memory:712317e9-d3aa-42d7-b3bf-465ba28c9627)",
-      "repos.json aligned to v2: legacy/company-os/agent-arena maintenance, fork notes corrected, custom-skills all to jumi-ops, jumi-city remote verified"
+      "repos.json aligned to v2: legacy/company-os/agent-arena maintenance, fork notes corrected, custom-skills all to jumi-ops, jumi-city remote verified",
+      "ops Phase 1 F1 fixed, first push 405893a, pre-commit hook installed; catalog Phase 1 merged to main b50d194"
     ],
     "blocked": [
-      "ops Phase 1 first push: F1 allowlist .gitignore must fail-close inside allowed trees + negative tests before moving",
       "delete forks with open PRs #819/#2786/#32/#8700: only after PR closure + 30 days; forks do not block own-repo work",
       "archive legacy: not planned, live deployments stay maintenance",
       "move main site: URLs are contracts"
