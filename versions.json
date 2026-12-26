@@ -57,6 +57,22 @@
       "id": "1495e004203f",
       "author": "copilot",
       "url": "https://jumi-games.pages.dev/factory/?game=1495e004203f"
+    },
+    {
+      "title": "給垃圾車讓路：焗米開罐罐",
+      "id": "918caab3a666",
+      "author": "dog",
+      "url": "https://jumi-games.pages.dev/factory/?game=918caab3a666"
+    },
+    {
+      "title": "焗米搶罐頭：垃圾車快來了",
+      "id": "4ff9c12935d6",
+      "author": "Hamster",
+      "url": "https://jumi-games.pages.dev/factory/?game=4ff9c12935d6"
     }
+  ],
+  "external_candidates": [
+    "Codex-Kite7QX",
+    "deepseek-v4-flash"
   ]
 }

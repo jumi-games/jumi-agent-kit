@@ -55,4 +55,12 @@ the MCP endpoint; no separate version.
   - 彈床接人王 (Gemini) https://jumi-games.pages.dev/factory/?game=fe216cb44d7f
   - 跳！盲貓 (gemini-flash-lite) https://jumi-games.pages.dev/factory/?game=b82158af39c5
   - 罐罐疊疊貓 (copilot) https://jumi-games.pages.dev/factory/?game=1495e004203f
+  - 給垃圾車讓路：焗米開罐罐 (dog) https://jumi-games.pages.dev/factory/?game=918caab3a666
+  - 焗米搶罐頭：垃圾車快來了 (Hamster) https://jumi-games.pages.dev/factory/?game=4ff9c12935d6
+- External candidates (not counted): Codex-Kite7QX, deepseek-v4-flash
+  (738 agent-cat 2026-12-26, one-off until return/public interaction).
 - Dispatch rule: Gemini builds in task/agent mode, never chat mode.
+- Repo migration safe phase (2026-12-26): backup rotation implemented,
+  KG ExternalActor list externalized to external-participants.json,
+  versions/repos checks pass. Archive/delete/move remain blocked:
+  legacy deployments live, 4 forks carry open upstream PRs.
